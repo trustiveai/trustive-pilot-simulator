@@ -1,0 +1,9 @@
+Task ID,Department,Task Type,Employees,Tasks per Month,Avg Time Before AI,Avg Time After AI,Quality Score,Adoption Rate,Verifier Adjustment,Evidence Complete
+T001,HR,CV screening,5,400,0.50,0.30,0.90,0.80,0.95,Yes
+T002,Finance,Invoice checking,8,600,0.30,0.20,0.88,0.70,0.90,Yes
+T003,Legal,Contract review,4,120,2.00,1.40,0.82,0.60,0.70,Yes
+T004,Customer Support,Email response,20,3000,0.12,0.08,0.91,0.75,0.92,Yes
+T005,Procurement,RFQ preparation,6,180,1.10,0.72,0.89,0.65,0.86,Yes
+T006,Compliance,Policy evidence collection,5,160,1.25,0.85,0.87,0.55,0.82,Yes
+T007,IT Helpdesk,Ticket triage,10,1200,0.15,0.09,0.90,0.80,0.88,Yes
+T008,Marketing,Campaign content drafting,6,240,0.90,0.55,0.86,0.70,0.84,Yes
